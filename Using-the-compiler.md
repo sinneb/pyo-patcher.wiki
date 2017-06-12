@@ -1,1 +1,1 @@
-Ready to give pyo-patcher a spin? You can use the webbased graphical 
+Ready to give pyo-patcher a spin? You can use the webbased visual programming environment to create pyo DSP scripts. Upon download, the script is picked up by your locally running compiler and is instantly compiled to a pyo DSP script. [Pyo](https://github.com/) is a superb audio DSP library for python. The pyo DSP script is instantly run.
